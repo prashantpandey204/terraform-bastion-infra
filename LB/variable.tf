@@ -1,4 +1,4 @@
-variable "bastion_pip_name" {
+variable "lb_name" {
   
 }
 
@@ -7,5 +7,9 @@ variable "location" {
 }
 
 variable "resource_group_name" {
+  
+}
+
+variable "pip_id" {
   
 }
